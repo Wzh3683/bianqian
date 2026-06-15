@@ -1,0 +1,15 @@
+# Build output
+dist/
+src-tauri/target/
+
+# Dependencies
+node_modules/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tauri generated
+src-tauri/gen/
